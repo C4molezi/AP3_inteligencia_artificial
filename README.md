@@ -2,7 +2,6 @@
 
 **Disciplina:** Algoritmos e Teoria dos Grafos (Prof. Guilherme Schardong)  
 **Aluno:** Gabriel Augusto Camolezi
-**Matrícula:** 202513215  
 **UFSM — Campus Cachoeira do Sul**
 
 ---
